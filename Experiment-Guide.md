@@ -4,73 +4,78 @@
 1. Enter the folder "CI/CD workshop"
 
 2. add box
-> vagrant box add jenkinsServer.box --name jenkinsServer
+`vagrant box add jenkinsServer.box --name jenkinsServer`
 
 3. run jenkinsServer
-> cd ./jenkinsServer
-> vagrant up
-> vagrant provision --provision-with runJenkins
+`cd ./jenkinsServer`
+`vagrant up`
+`vagrant provision --provision-with runJenkins`
 
 4. open browser to verify the service is running
 > visit http://localhost:8080
 
 5. **optional:** install provisioned plugins
-> vagrant provision --provision-with installPlugins
+>	vagrant provision --provision-with installPlugins
 
 
 ## Experiment Target (5 mins)
 **Build a pipeline with two Jenkins Jobs for the example project**
-* Repository:
+* Repository of target project:
 	* https://github.com/superxp1412/ciExample.git
-* Functions for Job1:
+* Functions of Job1:
 	* checkout the latest code from the given git repository
 	* execute maven task: compile
 	* trigger Job2 automatically when successfully executed
 	* pass the build number as parameters to Job2
 	* auto start build when new commits arrive
-* Functions for Job2:
+* Functions of Job2:
 	* clone workspace from job1
 	* execute maven task: clean install
 	* archive the target built packages
 	* change the version of the project based on build pipeline number before build
-* Functions for Build Pipeline View:
+* Functions of Build Pipeline View:
 	* be able to view the two jobs intuitively
 	* be able to trigger the build manually
 	* be able to view the console output of each job
-* Additional practices:
+* Additional requirements:
 	* download the target packages of last two builds from Jenkins
-
+	* version & archive every commit as a deployable package with "build number"
 
 
 ## Steps
-### Phase1: create a job(Job1) to build
+### Phase1: create a job(Job1) to compile code
 1. create a Jenkins job: Job1
-2. git plugin install
+2. git plugin install (git plugin)
 3. use git plugin to checkout the code from:
 > https://github.com/superxp1412/ciExample.git
-4. set Maven applications in Jenkins
+4. initialize Maven settings in Jenkins
 5. execute Maven goals in Job1:
-> clean compile
+`clean compile`
 
-### Phase2: create a job to run unit test
+### Phase2: install all the required plugins of this experiment
+1. jump into the folder jenkinsServer folder and execute:
+`vagrant provision --provision-with installPlugins`
+2. restart the vagrant box by execute:
+`vagrant reload`
+3. run Jenkins server:
+`vagrant provision --provision-with runJenkins`
+
+### Phase3: create a job to run unit test
 1. create a Jenkins job: Job2
 2. clone workspace from Job1
-3. run unit test
-4. trigger job2 by job1
+3. execute Maven goals in Job2:
+>	clean install
+4. realize that Job2 can be automatically triggered by Job1
 
-### phase3: auto trigger job2 after job1
+### phase4: auto trigger job2 when job1 finished successfully
 
-### phase4: create a view of build pipeline
+### phase5: create a view of build pipeline
 
-### phase5: auto trigger when new commit arrived
+### phase6: auto trigger when new commit arrived
 
-### phase6: archive & download for targets, and log review
+### phase7: archive & download for targets, and log review
 
-### phase7: employ the parameters & built-in variables to do the versioning for each commit
-
-## Retro:
-1. What are best practices did we used in the experiment.
-2. 发金数据连接，效果反馈
+### phase8: employ the parameters & built-in variables to do the versioning for each commit
 
 ## FAQ
 ### How to set the Maven applications in Jenkins?
@@ -96,16 +101,16 @@
 
 ## How to use versions-maven-plugin to change version of maven project
 1. add the dependency in Pom file:
->
 			<dependency>
             <groupId>org.codehaus.mojo</groupId>
             <artifactId>versions-maven-plugin</artifactId>
             <version>2.2</version>
         </dependency>
 2. execute maven goal to assign new version:
->
-	mvn versions:set -DnewVersion={{version_number_placeholder}}
+`versions:set -DnewVersion={{version_number_placeholder}}`
 
-3. commit version(clear backup files for versioning):
->
-	mvn versions:commit
+3. execute maven goal to commit version(clear backup files for versioning):
+`versions:commit`
+
+## Retro:
+1. What are best practices did we used in the experiment?
