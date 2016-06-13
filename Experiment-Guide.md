@@ -112,5 +112,3 @@
 3. execute maven goal to commit version(clear backup files for versioning):
 `versions:commit`
 
-## Retro:
-1. What are best practices did we used in the experiment?
