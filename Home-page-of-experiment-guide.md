@@ -1,1 +1,0 @@
-[Environment Preparation](https://github.com/superxp1412/ciExample/wiki/Experiment-Guide)
