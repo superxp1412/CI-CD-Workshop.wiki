@@ -1,5 +1,5 @@
 # CI/CD Workshop Guide
-[create an anchor](Experiment-Guide#FAQ)
+[create an anchor](.#FAQ)
 ## Environment Preparation（10 mins）
 1. Enter the folder "CI/CD workshop"
 
@@ -77,7 +77,7 @@
 
 ### phase8: employ the parameters & built-in variables to do the versioning for each commit
 
-## FAQ<a href="#FAQ">FAQ</a>
+## FAQ
 ### How to set the Maven applications in Jenkins?
 1. Navigate to **jenkins->Manage Jenkins->Configure System->Maven->Maven installations**
 2. Give a Name for this maven
