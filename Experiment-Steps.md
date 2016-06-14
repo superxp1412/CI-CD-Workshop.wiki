@@ -2,7 +2,7 @@
 ### Phase1: create a job(Job1) to compile code
 1. create a Jenkins job: Job1
 2. git plugin install (git plugin)
-3. use git plugin to checkout the code from:
+3. use git plugin to checkout the code from:   
 > https://github.com/superxp1412/ciExample.git
 4. initialize Maven settings in Jenkins
 5. execute Maven goals in Job1:
