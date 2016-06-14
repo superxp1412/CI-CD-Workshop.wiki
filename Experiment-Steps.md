@@ -19,7 +19,7 @@
 1. create a Jenkins job: Job2
 2. clone workspace from Job1
 3. execute Maven goals in Job2:
->	clean install
+`clean install`
 4. realize that Job2 can be automatically triggered by Job1
 
 ### phase4: auto trigger job2 when job1 finished successfully
