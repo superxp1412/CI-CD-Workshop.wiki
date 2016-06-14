@@ -18,7 +18,7 @@
  section of downstream jobs.
 
 ### How to create a Build Pipeline View?
-[snapshot]
+[[https://github.com/superxp1412/ciExample/blob/master/Docs/images/buildPipeline_step1.png|alt=first]]
 
 ## How to use versions-maven-plugin to change version of maven project
 1. add the dependency in Pom file:
