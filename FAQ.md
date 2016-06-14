@@ -3,13 +3,16 @@
 1. Navigate to **jenkins->Manage Jenkins->Configure System->Maven->Maven installations**
 2. Give a Name for this maven
 2. configure MAVEN_HOME to be **/home/vagrant/apache-maven-3.3.9**
+[[https://github.com/superxp1412/ciExample/blob/master/Docs/images/mavenInstall_step1.png|alt=first]]
+[[https://github.com/superxp1412/ciExample/blob/master/Docs/images/mavenInstall_step2.png|alt=second]]
 
 ### How to install plugins
 1. Navigate to **jenkins->Manage Jenkins->Manage Plugins->Available**
 2. Input a plugin name in the Filter(right-up corner)
 3. Select the plugins to be installed
 2. Click "Install without restart" or "Download now and install after restart"
-
+[[https://github.com/superxp1412/ciExample/blob/master/Docs/images/enterPluginManagement.png|alt=first]]
+[[https://github.com/superxp1412/ciExample/blob/master/Docs/images/pluginInstall.png|alt=second]]
 
 ### How to Clone Workspace from upstream job?
 1. define the files to be archived in "Post-build Actions"
