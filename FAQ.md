@@ -19,6 +19,7 @@
 
 ### How to create a Build Pipeline View?
 [[https://github.com/superxp1412/ciExample/blob/master/Docs/images/buildPipeline_step1.png|alt=first]]
+[[https://github.com/superxp1412/ciExample/blob/master/Docs/images/buildPipeline_step2.png|alt=second]]
 
 ## How to use versions-maven-plugin to change version of maven project
 1. add the dependency in Pom file:
