@@ -8,9 +8,9 @@
 `clean compile`
 
 ### Phase2: install all the required plugins of this experiment
-1. jump into the folder jenkinsServer folder and execute:
+1. jump into the folder jenkinsServer folder and execute:  
 `vagrant provision --provision-with installPlugins`
-2. restart the vagrant box by execute:
+2. restart the vagrant box by execute:  
 `vagrant reload`
 3. run Jenkins server:
 `vagrant provision --provision-with runJenkins`
