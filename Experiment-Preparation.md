@@ -1,5 +1,5 @@
 ## Environment Preparation（10 mins）
-1. Enter the folder "jenkinsServer"
+1. Enter the folder "jenkinsServer"  
 `cd ./jenkinsServer`
 
 2. add box  
