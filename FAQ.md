@@ -31,8 +31,8 @@
             <artifactId>versions-maven-plugin</artifactId>
             <version>2.2</version>
         </dependency>
-2. execute maven goal to assign new version:
+2. execute maven goal to assign new version:  
 `versions:set -DnewVersion={{version_number_placeholder}}`
 
-3. execute maven goal to commit version(clear backup files for versioning):
+3. execute maven goal to commit version(clear backup files for versioning):  
 `versions:commit`
