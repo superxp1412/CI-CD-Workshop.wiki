@@ -8,7 +8,8 @@
 `clean compile`
 
 ### Phase2: install all the required plugins of this experiment   
-In order to reduce the time for plugins installation. We provided a way to install the required plugins automatically. (realised by copy the .jpi files into the 'plugin' folder of $JENKINS_HOME)
+In order to reduce the time for plugins installation. We've provided a script to install the required plugins by copy the .jpi files into the 'plugin' folder of $JENKINS_HOME.
+
 1. jump into the folder jenkinsServer folder and execute:  
 `vagrant provision --provision-with installPlugins`
 2. restart the vagrant box by execute:  
