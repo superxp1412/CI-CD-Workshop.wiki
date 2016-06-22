@@ -12,10 +12,9 @@ In order to reduce the time for plugins installation. We've provided a script to
 
 1. jump into the folder jenkinsServer folder and execute:  
 `vagrant provision --provision-with installPlugins`
-2. restart the vagrant box by execute:  
-`vagrant reload`
-3. run Jenkins server:
-`vagrant provision --provision-with runJenkins`
+2. restart the vagrant & run jenkinsServer:  
+`vagrant reload --provision-with runJenkins`
+
 
 ### Phase3: create a job to run unit test
 1. create a Jenkins job: Job2
